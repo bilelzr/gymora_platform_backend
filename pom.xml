@@ -38,6 +38,7 @@
         <module>platform/gymora-access</module>
         <module>modules/gymora-membership</module>
         <module>modules/gymora-subscription</module>
+        <module>modules/gymora-finance</module>
         <module>gymora-app</module>
     </modules>
 
@@ -71,6 +72,11 @@
             <dependency>
                 <groupId>com.gymora</groupId>
                 <artifactId>gymora-subscription</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.gymora</groupId>
+                <artifactId>gymora-finance</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>

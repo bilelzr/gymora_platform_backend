@@ -43,6 +43,10 @@
             <groupId>com.gymora</groupId>
             <artifactId>gymora-subscription</artifactId>
         </dependency>
+        <dependency>
+            <groupId>com.gymora</groupId>
+            <artifactId>gymora-finance</artifactId>
+        </dependency>
 
         <!-- Runtime -->
         <dependency>
